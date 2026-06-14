@@ -1,0 +1,197 @@
+# ==============================================
+# 基础通用忽略项
+# ==============================================
+# 日志文件
+*.log
+*.log.*
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# 临时文件
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+.cache
+.idea
+.vscode
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# 操作系统文件
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# ==============================================
+# 依赖目录
+# ==============================================
+# Node.js
+node_modules/
+bower_components/
+jspm_packages/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+ENV/
+.venv/
+.env
+.venv3/
+pip-wheel-metadata/
+poetry.lock
+Pipfile.lock
+
+# Java
+target/
+build/
+.gradle/
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+
+# Go
+vendor/
+bin/
+pkg/
+
+# Rust
+target/
+Cargo.lock
+
+# PHP
+vendor/
+composer.lock
+
+# Ruby
+vendor/bundle/
+.bundle/
+
+# ==============================================
+# 构建产物与编译输出
+# ==============================================
+dist/
+build/
+out/
+output/
+public/build/
+.next/
+.nuxt/
+.gatsby/
+.cache/
+.parcel-cache/
+.eslintcache
+.stylelintcache
+tsconfig.tsbuildinfo
+
+# 打包文件
+*.tar.gz
+*.zip
+*.rar
+*.7z
+*.exe
+*.dll
+*.so
+*.dylib
+
+# ==============================================
+# 版本控制与Git相关
+# ==============================================
+.git/
+.svn/
+.hg/
+.gitignore
+.gitattributes
+.gitmodules
+
+# ==============================================
+# 数据库与数据文件
+# ==============================================
+*.db
+*.sqlite
+*.sqlite3
+*.sql
+*.dump
+*.bak
+*.backup
+
+# ==============================================
+# 测试与覆盖率
+# ==============================================
+coverage/
+.nyc_output/
+test-results/
+*.lcov
+.coverage
+.coverage.*
+
+# ==============================================
+# 文档与媒体文件
+# ==============================================
+# 大体积文档
+*.pdf
+*.doc
+*.docx
+*.ppt
+*.pptx
+*.xls
+*.xlsx
+
+# 图片与媒体
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.svg
+*.ico
+*.mp4
+*.mp3
+*.wav
+*.webm
+*.webp
+
+# ==============================================
+# 环境与配置文件
+# ==============================================
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env.*.local
+*.env
+.secrets
+*.pem
+*.key
+*.cert
+config/local.json
+
+# ==============================================
+# 其他大型文件
+# ==============================================
+# 大于10MB的文件（Cursor会自动忽略大文件，但显式列出更保险）
+*.bin
+*.iso
+*.img
+*.tar
+*.gz
+*.bz2
+*.xz# Add directories or file patterns to ignore during indexing (e.g. foo/ or *.csv)
